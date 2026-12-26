@@ -2,6 +2,7 @@ import { useState, useEffect, useCallback, useRef, useMemo } from "react";
 import SunCalc from "suncalc";
 import TopView from "./components/TopView.jsx";
 import SideView from "./components/SideView.jsx";
+import LegalDialog from "./components/LegalDialog.jsx";
 import { Input } from "./components/ui/input.jsx";
 import { Slider } from "./components/ui/slider.jsx";
 import {
@@ -447,9 +448,11 @@ export default function App() {
       </div>
 
       <footer className="mt-auto py-3 text-center" style={{ fontSize: 10, color: "#3f3f46" }}>
-        <a href="https://github.com/brio50/solarpath/blob/main/CHANGELOG.md" target="_blank" rel="noopener noreferrer" className="hover:text-zinc-400 transition-colors">v1.0.2</a>
+        <a href="https://github.com/brio50/solarpath/blob/main/CHANGELOG.md" target="_blank" rel="noopener noreferrer" className="hover:text-zinc-400 transition-colors">v1.0.3</a>
         {" · "}
         <a href="https://github.com/brio50/solarpath" target="_blank" rel="noopener noreferrer" className="hover:text-zinc-400 transition-colors">github.com/brio50/solarpath</a>
+        {" · "}
+        <LegalDialog />
       </footer>
 
     </div>

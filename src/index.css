@@ -18,3 +18,13 @@ body {
 #root {
   width: 100%;
 }
+
+/* Keep the consent banner below the footer instead of over it */
+body > .consent-banner {
+  position: sticky;
+}
+
+/* Nothing to reopen while the consent banner is already showing */
+body:has(> .consent-banner) .cookie-choices {
+  display: none;
+}

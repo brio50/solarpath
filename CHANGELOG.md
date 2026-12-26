@@ -1,11 +1,18 @@
 # Changelog
 
-## v1.0.2 — 2026-05-09
+## [1.0.3] - 2026-12-26
+
+### Added
+- MIT License
+- Legal popup in the footer with License and Privacy tabs
+- Cookie consent banner for Google Analytics, which is given the page address without the place, coordinates, date or facing direction
+
+## [1.0.2] - 2026-05-09
 
 ### Changed
 - Mobile facing control: slider replaced with N / E / S / W cardinal buttons (90° intervals) below the `md` breakpoint; degree text input remains for custom values
 
-## v1.0.1 — 2026-04-27
+## [1.0.1] - 2026-04-27
 
 ### Fixed
 - Window dot tooltips now show correct local time for the displayed location, including DST. Previously, times used a longitude-rounded UTC offset (PST for Seattle year-round), making them 1 hour early in summer. Now uses IANA timezone lookup (`tz-lookup`) with `Intl.DateTimeFormat`, so times reflect the actual local clock at the selected coordinates.

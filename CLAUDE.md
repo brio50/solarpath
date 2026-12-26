@@ -11,6 +11,8 @@ https://github.com/brio50/solarpath.git
 - `src/lib/solar.js` — all solar geometry math (pure functions, no React)
 - `src/components/TopView.jsx` — top-down SVG diagram (azimuth/compass view)
 - `src/components/SideView.jsx` — side elevation SVG diagram (facing south)
+- `src/components/LegalDialog.jsx` - the footer's Legal button and its popup, with License (the text of `LICENSE`) and Privacy tabs
+- `public/consent.js` - the banner that asks before Google Analytics loads; the same file as in the `divisor` repo
 - `src/App.jsx` — controls, location search, now-dot timer, legend, layout
 - `src/components/ui/input.jsx` — shadcn-style dark Input component
 - `src/components/ui/slider.jsx` — Radix UI slider with emerald theme
